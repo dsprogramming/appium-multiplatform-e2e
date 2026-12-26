@@ -16,7 +16,8 @@ public sealed class CourierApp(Platform platform)
 {
     private const int MostSwipes = 12;
     private const int MostTries = 3;
-    private static readonly TimeSpan Patience = TimeSpan.FromSeconds(60);
+    /// <summary>On a slow GitHub Mac one question to the app was seen to take a whole minute, so a wait has room for more than one.</summary>
+    private static readonly TimeSpan Patience = TimeSpan.FromSeconds(180);
     private static readonly TimeSpan Reaction = TimeSpan.FromSeconds(3);
 
     private readonly By primaryAction = platform.ByIdentifier("onboarding.primaryAction");

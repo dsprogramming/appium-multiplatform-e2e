@@ -29,7 +29,8 @@ import org.openqa.selenium.interactions.Sequence;
  * <p>Every element is found by an identifier that all platforms share, so this class is the same for each of them.
  */
 public final class CourierApp {
-    private static final Duration PATIENCE = Duration.ofSeconds(60);
+    /** On a slow GitHub Mac one question to the app was seen to take a whole minute, so a wait has room for more than one. */
+    private static final Duration PATIENCE = Duration.ofSeconds(180);
     private static final Duration REACTION = Duration.ofSeconds(3);
     private static final int MOST_SWIPES = 12;
     private static final int MOST_TRIES = 3;

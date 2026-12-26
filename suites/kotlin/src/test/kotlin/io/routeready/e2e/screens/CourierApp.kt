@@ -19,7 +19,8 @@ import org.openqa.selenium.interactions.Pause
 import org.openqa.selenium.interactions.PointerInput
 import org.openqa.selenium.interactions.Sequence
 
-private val PATIENCE = 60.seconds
+/** On a slow GitHub Mac one question to the app was seen to take a whole minute, so a wait has room for more than one. */
+private val PATIENCE = 180.seconds
 private val REACTION = 3.seconds
 private const val MOST_SWIPES = 12
 private const val MOST_TRIES = 3

@@ -5,7 +5,8 @@ import type { Launch } from "./launch.ts";
 import type { Orientation, Platform } from "./platform.ts";
 import { Screen } from "./screen.ts";
 
-const PATIENCE = 60_000;
+/** On a slow GitHub Mac one question to the app was seen to take a whole minute, so a wait has room for more than one. */
+const PATIENCE = 180_000;
 const REACTION = 3_000;
 const MOST_SWIPES = 12;
 const MOST_TRIES = 3;
