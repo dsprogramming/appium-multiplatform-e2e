@@ -115,8 +115,10 @@ jobs:
           disable-animations: true
           script: scripts/run.sh android --lang "$SUITE_LANGUAGE"
 
+      # A report that GitHub could not store must not turn passed scenarios red.
       - name: Upload the results
         if: ${{ !cancelled() }}
+        continue-on-error: true
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: ${{ matrix.language }}-android
@@ -175,6 +177,7 @@ jobs:
 
       - name: Upload the results
         if: ${{ !cancelled() }}
+        continue-on-error: true
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: ${{ matrix.language }}-ios
@@ -225,6 +228,7 @@ jobs:
 
       - name: Upload the results
         if: ${{ !cancelled() }}
+        continue-on-error: true
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: ${{ matrix.language }}-web
