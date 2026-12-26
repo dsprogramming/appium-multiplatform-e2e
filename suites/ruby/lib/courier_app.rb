@@ -17,7 +17,8 @@ class CourierApp
     setup_complete: "onboarding.screen.setupComplete"
   }.freeze
 
-  PATIENCE = 60
+  # On a slow GitHub Mac one question to the app was seen to take a whole minute, so a wait has room for more than one.
+  PATIENCE = 180
   REACTION = 3
   MOST_SWIPES = 12
   MOST_TRIES = 3
