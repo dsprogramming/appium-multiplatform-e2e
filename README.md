@@ -57,6 +57,10 @@ iOS, Android, and the web run here today; the [roadmap](docs/ROADMAP.md) says wh
 Every driver in the table is an official one of the Appium project, so one server and one protocol serve all six platforms.
 The flow is the list of steps an app shows, and its version belongs to the [contract](https://github.com/dsprogramming/server-driven-app-contracts), not to the release of an app.
 
+**The suite tests fixed releases on purpose, not the newest code.**
+All of them have the same version of the flow, so the same scenarios and the same results fit every platform, and a failure never comes from an app that changed overnight.
+A newer iOS release already has version 2 of the flow, and it joins the table when the scenarios support that version.
+
 ## 📑 Contents
 
 - [📱 Platforms](#-platforms)
@@ -99,7 +103,7 @@ def test_a_courier_completes_a_plan_from_welcome_to_the_end(app: CourierApp):
 ## 🚀 Quick start
 
 It needs Node.js, the tools of the language you choose, and those of the platform: Xcode, an Android emulator, or Chrome; [RUNNING.md](docs/RUNNING.md#what-it-needs) has the versions.
-The app projects are expected next to this folder, at the release named in [`e2e.yml`](.github/workflows/e2e.yml); the newer iOS code already has the next version of the flow, which this suite does not test yet.
+The app projects are expected next to this folder, at the release named in [`e2e.yml`](.github/workflows/e2e.yml).
 
 ```bash
 ./e2e
