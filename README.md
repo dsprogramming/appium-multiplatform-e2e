@@ -30,6 +30,12 @@ Same scenarios, same names, same locators, in the style of each language.
 
 </div>
 
+<!-- product-map:start, written by product/map.mjs of server-driven-app-contracts -->
+> 🌍 **One product on every platform:** [iOS](https://github.com/dsprogramming/swiftui-uikit-server-driven-onboarding-claude-code) · [Android](https://github.com/dsprogramming/kotlin-compose-server-driven-onboarding-maestro) · [Web](https://github.com/dsprogramming/typescript-server-driven-onboarding-playwright) · [macOS](https://github.com/dsprogramming/macos-cpp-appkit-server-driven-onboarding) 🚧 · Windows, Linux and a server 📋<br/>
+> **What they share:** [one contract](https://github.com/dsprogramming/server-driven-app-contracts) · **one Appium suite (this repository)** in Java, Kotlin, Python, TypeScript, Ruby and C# · [the Mobile Team Handbook](https://github.com/dsprogramming/mobile-team-handbook)<br/>
+> **[See the whole product →](https://github.com/dsprogramming/server-driven-app-contracts#-the-whole-product)**
+<!-- product-map:end -->
+
 | iOS: SwiftUI and UIKit | Android: Jetpack Compose | Web: TypeScript |
 |:---:|:---:|:---:|
 | <img src="docs/images/transport-ios.png" width="240" alt="The transport step on an iPhone, with Car selected"> | <img src="docs/images/transport-android.png" width="240" alt="The transport step on an Android phone, with Bicycle selected"> | <img src="docs/images/transport-web.png" width="240" alt="The transport step in a browser, with Scooter selected"> |
