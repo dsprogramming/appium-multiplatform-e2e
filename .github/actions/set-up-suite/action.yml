@@ -41,7 +41,15 @@ runs:
       with:
         dotnet-version: 10.0.x
 
+    # One driver builds native code while it installs, and that build sometimes fails for no reason of ours.
+    # `npm ci` starts from an empty folder every time, so a new attempt keeps nothing from the failed one.
     - name: Install Appium and its drivers
       shell: bash
-      run: npm ci --no-fund --no-audit
+      run: |
+        for attempt in 1 2 3; do
+          if npm ci --no-fund --no-audit; then exit 0; fi
+          echo "::warning::Attempt $attempt of 3 to install Appium failed."
+          if [ "$attempt" -lt 3 ]; then sleep 10; fi
+        done
+        exit 1
       working-directory: shared/server
